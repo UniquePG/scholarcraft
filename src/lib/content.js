@@ -22,8 +22,8 @@ export const indexing = ["SCI", "Scopus", "WoS", "ABDC (Q1–Q4)"];
 
 /** Replace placeholder values with your real metrics before launch. */
 export const metrics = [
-  { value: "—", label: "Years academic experience", note: "metric to confirm" },
-  { value: "—", label: "Theses & papers delivered", note: "metric to confirm" },
+  { value: "5+", label: "Years academic experience", note: "metric to confirm" },
+  { value: "100+", label: "Theses & papers delivered", note: "metric to confirm" },
   { value: "Any", label: "Subject domains covered", note: null },
   { value: "100%", label: "Originality-focused delivery", note: null },
 ];
